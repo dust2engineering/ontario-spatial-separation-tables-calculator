@@ -1,0 +1,14 @@
+Spot-check against a published Ontario document - City of Brockville staff report SR2023-221
+(325 Crocker Cres., Dec 5, 2023): an F-3 industrial building with an exposing building face of
+198 m2 at a limiting distance of 13.22 m. The report states the wall "would be limited to 63%
+unprotected openings" under Table 3.2.3.1.B. (Face ratio in the 3:1 to 10:1 band; face falls
+in the 250 m2 row; the 13.22 m limiting distance takes the 13 m table column.)
+
+$ python3 spatial_separation_tables.py --group F-3 --sprinklered no --face-area 198 --ld 13.22 --length 28.3 --height 7
+
+Table 3.2.3.1.B | face area row 250 m2 | ratio band ratio_3_10
+Maximum aggregate area of unprotected openings: 63% of the exposing building face (at the LD 13 m table column)
+= 124.74 m2 of openings permitted on a 198.0 m2 face
+
+The Brockville report states 63% for the same face - match. (The report also records that a
+limiting-distance agreement raising the LD to 15.8 m removed the wall's fire-rating requirement.)

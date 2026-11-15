@@ -1,0 +1,7 @@
+Group E retail face, sprinklered building:
+
+$ python3 spatial_separation_tables.py --group E --sprinklered yes --face-area 80 --ld 4
+
+Table 3.2.3.1.E | face area row 80 m2 | ratio band n/a (no ratio bands)
+Maximum aggregate area of unprotected openings: 20% of the exposing building face (at the LD 4 m table column)
+= 16.0 m2 of openings permitted on a 80.0 m2 face
